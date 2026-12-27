@@ -51,6 +51,16 @@
               "strict_min_version": "140.0"
             }
           }
+        },
+        {
+          "version": "0.6.1",
+          "update_link": "https://github.com/bigsk1/jarvis-firefox-extension/releases/download/v0.6.1/jarvis_companion-0.6.1.xpi",
+          "update_hash": "sha256:954f58f899f5ece96a0d0132570f6aa95729f2b8e2d36065c5045c5d7fe1a6d0",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
         }
       ]
     }
